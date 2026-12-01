@@ -1,7 +1,7 @@
 {
-  "resolved": 105,
+  "resolved": 106,
   "window": 50,
-  "mae": 0.073,
-  "naive_mae": 0.073,
+  "mae": 0.063,
+  "naive_mae": 0.063,
   "directional_hit_rate": null
 }
