@@ -1,11 +1,11 @@
 {
   "bank": "HNB",
   "currency": "USD",
-  "tt_buy": 329.4,
-  "tt_sell": 336.65,
+  "tt_buy": 329.15,
+  "tt_sell": 336.4,
   "spread": 7.25,
-  "updated_on": "2026-12-09T04:36:11.000Z",
-  "fetched_at": "2026-12-09T04:50:18+00:00",
+  "updated_on": "2026-12-11T04:01:30.000Z",
+  "fetched_at": "2026-12-11T04:30:21+00:00",
   "changed": true,
-  "message": "HNB USD TT rate \u2014 Buy 329.40 / Sell 336.65 LKR"
+  "message": "HNB USD TT rate \u2014 Buy 329.15 / Sell 336.40 LKR"
 }
